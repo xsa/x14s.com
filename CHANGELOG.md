@@ -2,6 +2,11 @@
 
 Author: Xavier Santolaria
 
+## 2.5.0 (2026-11-24)
+
+- Coach's picks, Readings: new collapsed block "More books I loved" under the list, so the card stays short while the bookshelf can grow. Started with The Five Dysfunctions of a Team, Pep Confidential, The Talent Code and What Got You Here Won't Get You There (affiliate links, sorted by title). Add a book with one more list line inside the `<details>` block in `content/recommended.md`.
+- Coach's picks, Readings: old `amzn.to` links replaced by the current `link.amazon` links for 7 Keys To Being A Great Coach, The Champion's Mind, Hidden Potential, The Manager and Small-Sided Games (same links as in the Notion library).
+
 ## 2.4.0 (2026-11-02)
 
 - Coach's picks, Training gear: added the Eartec UltraLITE-HD Wireless headsets (affiliate link, photo in `images/products/`).
