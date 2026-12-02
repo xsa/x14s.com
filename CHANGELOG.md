@@ -2,6 +2,10 @@
 
 Author: Xavier Santolaria
 
+## 2.5.1 (2026-12-02)
+
+- Team, Full CV, Education: added the Swiss Jeunesse+Sport certification, Moniteur J+S (2026), with a link to the official J+S page. The CV PDF picks it up on the next build.
+
 ## 2.5.0 (2026-11-24)
 
 - Coach's picks, Readings: new collapsed block "More books I loved" under the list, so the card stays short while the bookshelf can grow. Started with The Five Dysfunctions of a Team, Pep Confidential, The Talent Code and What Got You Here Won't Get You There (affiliate links, sorted by title). Add a book with one more list line inside the `<details>` block in `content/recommended.md`.

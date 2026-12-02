@@ -23,6 +23,7 @@ More than 40 years in field hockey, first as a player and then as a coach, from 
 ### Education
 
 - 🌐 **FIH:** Level 1 Coach, Level 2 Coach (by equivalence), [Level 3 Coach](https://academy.fih.hockey/coach) in progress.
+- 🇨🇭 **Jeunesse+Sport (J+S):** [Moniteur J+S](https://www.jugendundsport.ch/fr/informations-moniteurs-js) (2026).
 - 🇧🇪 **ADEPS:** [Moniteur Sportif Educateur](https://formation-cadres-adeps.cfwb.be/vocation-pedagogique/moniteur-sportif-educateur/) (2014) and [Moniteur Sportif Initiateur](https://formation-cadres-adeps.cfwb.be/vocation-pedagogique/moniteur-sportif-initiateur/) (2013).
 - 🇧🇪 **Hockey Belgium (ARBH/KBHB):** Level 3 Coach (2012).
 
