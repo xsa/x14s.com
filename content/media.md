@@ -1,5 +1,10 @@
 Blogs, articles and press coverage of Xavier Santolaria's coaching journey.
 
+### 2026-11-14 [Rencontre des meilleurs entraîneurs à Ittigen](https://swisshockey.org/fr/rencontre-des-meilleurs-entraineurs-a-ittigen/)
+source: [swisshockey.org](https://swisshockey.org/) 🇨🇭 🌐
+
+Le 14 novembre, les entraîneurs des équipes nationales de Swiss Hockey se sont réunis à la Maison du Sport d'Ittigen. Xavier Santolaria a montré, avec les garçons U16, comment l'équipe s'est mise d'accord sur cinq valeurs en six semaines et en a tiré son propre manifeste.
+
 ### 2026-10-07 [How USTS plans every session with LEAD](https://www.leadfieldhockey.com/blog/how-usts-plans-every-session-with-lead)
 source: [leadfieldhockey.com](https://www.leadfieldhockey.com/) 🇧🇪 🌐
 
