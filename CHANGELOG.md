@@ -2,6 +2,10 @@
 
 Author: Xavier Santolaria
 
+## 2.5.2 (2026-12-08)
+
+- Media: added the Swiss Hockey article on the national team coaches' meeting in Ittigen (14 November 2026), where I presented how the U16 boys agreed on five values and wrote their own team manifesto.
+
 ## 2.5.1 (2026-12-02)
 
 - Team, Full CV, Education: added the Swiss Jeunesse+Sport certification, Moniteur J+S (2026), with a link to the official J+S page. The CV PDF picks it up on the next build.
