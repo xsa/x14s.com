@@ -2,6 +2,10 @@
 
 Author: Xavier Santolaria
 
+## 2.6.1 (2026-12-21)
+
+- Team, Full CV, Swiss Hockey Federation: added the U21 Girls indoor role for this winter (December 2026 to January 2027).
+
 ## 2.6.0 (2026-12-21)
 
 - Media: added the Swiss Hockey article announcing my appointment as head coach of the Swiss women's national team (20 December 2026).
