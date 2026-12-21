@@ -5,7 +5,7 @@ Author: Xavier Santolaria
 ## 2.6.1 (2026-12-21)
 
 - Team, Full CV, Swiss Hockey Federation: added the U21 Girls indoor role for this winter (December 2026 to January 2027).
-- Team, Full CV, Swiss Hockey Federation: the single "Youth coaching, U14 to U16" line is now one line per team: U14 (2023-2025), U16 Boys (2025-2026) and U15 Girls (2026 to February 2027).
+- Team, Full CV, Swiss Hockey Federation: the single "Youth coaching, U14 to U16" line is now one line per team: U14 (2023-2025), U16 Boys (2025-2026) and U16 Girls (2026-2027). The Swiss Hockey lines show years only, without months.
 
 ## 2.6.0 (2026-12-21)
 
