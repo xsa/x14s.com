@@ -1,5 +1,10 @@
 Blogs, articles and press coverage of Xavier Santolaria's coaching journey.
 
+### 2026-12-20 [Xavier Santolaria prend les rênes de l'équipe nationale féminine](https://swisshockey.org/fr/xavier-santolaria-prend-les-renes-de-lequipe-nationale-feminine/)
+source: [swisshockey.org](https://swisshockey.org/) 🇨🇭 🌐
+
+Swiss Hockey nomme Xavier Santolaria entraîneur principal de l'équipe nationale féminine, à la suite de Jorge Nolte. Ses premières priorités : rencontrer joueuses et staff, donner à l'équipe une identité de jeu et des valeurs communes, et préparer l'EuroHockey II d'août 2027 en lien étroit avec les clubs.
+
 ### 2026-11-14 [Rencontre des meilleurs entraîneurs à Ittigen](https://swisshockey.org/fr/rencontre-des-meilleurs-entraineurs-a-ittigen/)
 source: [swisshockey.org](https://swisshockey.org/) 🇨🇭 🌐
 
