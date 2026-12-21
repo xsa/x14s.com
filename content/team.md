@@ -43,8 +43,10 @@ More than 40 years in field hockey, first as a player and then as a coach, from 
 | | |
 |---|---|
 | 2027-present | Head Coach, Women's National Team (from Jan 2027) |
-| 2023-present | Youth coaching, U14 to U16 |
 | 2026-2027 | Coach, U21 Girls (indoor) (Dec 2026 to Jan 2027) |
+| 2026-2027 | Coach, U15 Girls (until Feb 2027) |
+| 2025-2026 | Coach, U16 Boys |
+| 2023-2025 | Coach, U14 |
 
 #### 🇨🇭 Servette HC
 
