@@ -2,6 +2,11 @@
 
 Author: Xavier Santolaria
 
+## 2.6.0 (2026-12-21)
+
+- Media: added the Swiss Hockey article announcing my appointment as head coach of the Swiss women's national team (20 December 2026).
+- Team, Full CV, Swiss Hockey Federation: new role, Head Coach, Women's National Team, starting in January 2027. The CV PDF picks it up on the next build.
+
 ## 2.5.2 (2026-12-08)
 
 - Media: added the Swiss Hockey article on the national team coaches' meeting in Ittigen (14 November 2026), where I presented how the U16 boys agreed on five values and wrote their own team manifesto.
